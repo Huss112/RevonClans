@@ -1,0 +1,19 @@
+name: RevonClans
+version: '${project.version}'
+main: com.revon.clans.RevonClans
+api-version: '1.21'
+author: Revon
+description: Lightweight clans/teams plugin with GUI, invites and PlaceholderAPI
+softdepend: [PlaceholderAPI]
+commands:
+  clan:
+    description: RevonClans main command
+    aliases: [clans, revonclans, team]
+    usage: /clan help
+permissions:
+  revonclans.use:
+    default: true
+  revonclans.papi:
+    default: op
+  revonclans.admin:
+    default: op

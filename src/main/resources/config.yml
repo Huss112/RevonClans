@@ -1,0 +1,12 @@
+# RevonClans
+max-members: 20
+invite-expire-seconds: 60
+# false = block damage between members of the same clan
+friendly-fire: false
+gui:
+  # fill empty slots with gray glass panes
+  filler: true
+  # max time between two clicks on a head to open the kick menu (milliseconds)
+  double-click-ms: 600
+placeholders:
+  no-clan: "-"
